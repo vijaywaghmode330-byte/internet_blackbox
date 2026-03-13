@@ -2,13 +2,7 @@
 Viral Trend Detection Route
 POST /api/v1/viral/score
 
-Computes a virality score for content based on:
-- Engagement velocity (likes, shares, comments growth rate)
-- Share-to-like ratio (high sharing = viral signal)
-- Comment-to-view ratio (controversy/interest)
-- Emotional intensity of text (strong emotions spread faster)
-- Content recency (newer = higher weight)
-- Keyword trending signals
+ 
 """
 
 from flask import Blueprint, request, jsonify

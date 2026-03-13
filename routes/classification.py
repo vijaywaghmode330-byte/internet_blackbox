@@ -2,11 +2,7 @@
 Content Category Classification Route
 POST /api/v1/classify/content
 
-Classifies text into: Politics, Health, Technology, Entertainment, Education,
-Sports, Business, Science, Crime, Environment, Other.
 
-Uses keyword-based TF-IDF + cosine similarity (no large model download needed).
-Can be upgraded to a HuggingFace zero-shot classifier later.
 """
 
 from flask import Blueprint, request, jsonify

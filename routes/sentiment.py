@@ -2,8 +2,7 @@
 Sentiment Analysis Route
 POST /api/v1/sentiment/analyze
 
-Uses VADER (best for social media) + TextBlob ensemble for higher accuracy.
-Returns: positive / negative / neutral with confidence scores.
+
 """
 
 from flask import Blueprint, request, jsonify

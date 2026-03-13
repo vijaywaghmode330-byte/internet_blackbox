@@ -2,16 +2,7 @@
 Misinformation / Fake News Flagging Route
 POST /api/v1/misinfo/check
 
-Detects signals commonly associated with misinformation:
-- Sensationalist / clickbait language patterns
-- Emotionally manipulative phrases
-- Unverified absolute claims ("100% proven", "doctors don't want you to know")
-- Conspiracy language patterns
-- Excessive capitalization & punctuation
-- Urgency/fear-mongering keywords
 
-NOTE: This is a heuristic NLP-based signal detector, NOT a fact-checking service.
-For production, integrate with fact-checking APIs (e.g., Google Fact Check API).
 """
 
 from flask import Blueprint, request, jsonify
